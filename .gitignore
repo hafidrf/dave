@@ -3,7 +3,6 @@ data/
 config/regions.json
 config/settings.json
 config/llm_key.txt
-.env
 
 # Python
 __pycache__/
@@ -11,3 +10,9 @@ __pycache__/
 .venv/
 venv/
 *.egg-info/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
